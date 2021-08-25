@@ -13,3 +13,5 @@ This mod adds three new methods to [MCPotionEffect](https://docs.blamejared.com/
 // Effect.addTooltipFooter(MCTextComponent entry);
 <effect:minecraft:luck>.addTooltipFooter("This line is at the bottom.");
 ```
+
+![](https://i.imgur.com/haYqWth.png)

@@ -30,6 +30,7 @@ Line order is determined by insertion order into the tooltip list. You can use e
 ## AllEffects
 This event is used to handle tooltip entries for all the effects being hovered as one combined list. This is fired after each of the individual effects have been collected using the SpecificEffect event. Cancelling the event will prevent the entire tooltip from being displayed.
 
+### Example
 ```java
     @SubscribeEvent
     public static void collectEffectTooltips(EffectTooltipEvent.AllEffects event) {
@@ -38,3 +39,4 @@ This event is used to handle tooltip entries for all the effects being hovered a
         event.getTooltips().add(new StringTextComponent("Hello world"));
     }
 ```
+

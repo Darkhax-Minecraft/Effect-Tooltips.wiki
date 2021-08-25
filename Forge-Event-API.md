@@ -20,7 +20,7 @@ Line order is determined by insertion order into the tooltip list. You can use e
     @SubscribeEvent
     public static void collectEffectTooltips(EffectTooltipEvent.SpecificEffect event) {
         
-        if (event.getEffect().getEffect() == Effects.POISON) {
+        if (event.getEffectInstance().getEffect() == Effects.POISON) {
             
             event.getTooltips().add(new StringTextComponent("This is a new tooltip! It is added between the title and the footer."));
         }
